@@ -12,7 +12,7 @@
     - [红黑树](/yanhuilee/hello_leetcode/wiki/红黑树 "红黑树")
     - [多路搜索树](/yanhuilee/hello_leetcode/wiki/多路搜索树 "多路搜索树")
     - [B+树](/yanhuilee/hello_leetcode/wiki/B+树 "B+树")
-    - [LSM树&#40;Log-Structured Merge Tree&#41;](?file=001-数据结构/004-树/04-LSM树&#40;Log-Structured Merge Tree&#41; "LSM树&#40;Log-Structured Merge Tree&#41;")
+    - [LSM树](/yanhuilee/hello_leetcode/wiki/LSM树 "LSM树")
     - [BitSet](/yanhuilee/hello_leetcode/wiki/BitSet "BitSet")
 - **图形结构**
     - [图的定义](/yanhuilee/hello_leetcode/wiki/图的定义 "图的定义")

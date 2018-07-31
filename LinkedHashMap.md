@@ -1,0 +1,3 @@
+《LinkedList、ConcurrentLinkedQueue、LinkedBlockingQueue》
+
+LruCache LinkedHashMap
